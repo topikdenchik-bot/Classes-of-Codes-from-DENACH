@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>iMac Mockup</title>
+<style>
+    body {
+        margin: 0;
+        background: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .imac {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .screen {
+        width: 600px;
+        height: 350px;
+        background: #111;
+        border-radius: 14px 14px 0 0;
+        border: 12px solid #d9d9d9;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .content {
+        color: white;
+        text-align: center;
+    }
+
+    .content h1 {
+        margin: 0;
+        font-size: 48px;
+        font-weight: 600;
+    }
+
+    .content p {
+        margin-top: 10px;
+        opacity: 0.8;
+    }
+
+    .chin {
+        width: 600px;
+        height: 60px;
+        background: #e6e6e6;
+        border-radius: 0 0 14px 14px;
+        position: relative;
+    }
+
+    .chin::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 24px;
+        color: #999;
+    }
+
+    .stand {
+        width: 80px;
+        height: 70px;
+        background: linear-gradient(#d0d0d0, #bfbfbf);
+        margin-top: -5px;
+    }
+
+    .base {
+        width: 180px;
+        height: 18px;
+        background: linear-gradient(#bfbfbf, #a9a9a9);
+        border-radius: 0 0 12px 12px;
+    }
+
+    @media (max-width: 700px) {
+        .screen, .chin {
+            width: 90vw;
+        }
+        .screen {
+            height: 50vw;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="imac">
+    <div class="screen">
+        <div class="content">
+            <h1>iMac</h1>
+            <p>Retina Display</p>
+        </div>
+    </div>
+    <div class="chin"></div>
+    <div class="stand"></div>
+    <div class="base"></div>
+</div>
+
+</body>
+</html>

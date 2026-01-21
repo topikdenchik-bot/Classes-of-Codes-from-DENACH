@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>iMac macOS Mock</title>
+
+<style>
+body {
+    margin: 0;
+    background: radial-gradient(#eaeaea, #cfcfcf);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* iMac */
+.imac {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Screen */
+.screen {
+    width: 720px;
+    height: 420px;
+    background: black;
+    border: 14px solid #e0e0e0;
+    border-radius: 16px 16px 0 0;
+    overflow: hidden;
+    position: relative;
+    animation: powerOn 1.2s ease-out;
+}
+
+/* macOS top bar */
+.menu-bar {
+    height: 28px;
+    background: rgba(30,30,30,0.9);
+    color: #fff;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+}
+
+/* iframe content */
+iframe {
+    border: none;
+    width: 100%;
+    height: calc(100% - 28px - 70px);
+}
+
+/* Dock */
+.dock {
+    height: 70px;
+    background: rgba(40,40,40,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+
+.icon {
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(#4e8cff, #1f5eff);
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.icon:hover {
+    transform: scale(1.4) translateY(-10px);
+}
+
+/* Chin */
+.chin {
+    width: 720px;
+    height: 70px;
+    background: #ededed;
+    border-radius: 0 0 16px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #aaa;
+    font-size: 26px;
+}
+
+/* Stand */
+.stand {
+    width: 90px;
+    height: 80px;
+    background: linear-gradient(#d0d0d0, #b8b8b8);
+    margin-top: -10px;
+}
+
+.base {
+    width: 200px;
+    height: 20px;
+    background: linear-gradient(#bdbdbd, #a5a5a5);
+    border-radius: 0 0 14px 14px;
+}
+
+/* Animation */
+@keyframes powerOn {
+    from {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    to {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="imac">
+
+    <div class="screen">
+        <div class="menu-bar"> Finder File Edit View Go Window Help</div>
+
+        <!-- ВСТАВЬ ЛЮБОЙ САЙТ -->
+        <iframe src="https://example.com"></iframe>
+
+        <div class="dock">
+            <div class="icon"></div>
+            <div class="icon"></div>
+            <div class="icon"></div>
+            <div class="icon"></div>
+            <div class="icon"></div>
+        </div>
+    </div>
+
+    <div class="chin"></div>
+    <div class="stand"></div>
+    <div class="base"></div>
+
+</div>
+
+</body>
+</html>
